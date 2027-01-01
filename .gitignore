@@ -1,0 +1,104 @@
+# Keep local files out unless explicitly included below.
+*
+!/README.md
+!/windows/
+!/windows/*.ps1
+!/windows/*.txt
+!/windows/*.py
+!/windows/*.cmd
+
+# Blender add-on and its subprocess entry points.
+!/mesh_prep/
+!/mesh_prep/*.py
+
+# SQuadGen inference, network configuration and Python helpers.
+!/SQuadGen/
+!/SQuadGen/LICENSE
+!/SQuadGen/infer_sqdiffuse.py
+!/SQuadGen/squadgen/
+!/SQuadGen/squadgen/fps.py
+!/SQuadGen/squadgen/inference.py
+!/SQuadGen/squadgen/network/
+!/SQuadGen/squadgen/network/models_*.py
+!/SQuadGen/squadgen/network/utils.py
+!/SQuadGen/squadgen/network/config/
+!/SQuadGen/squadgen/network/config/*.yaml
+!/SQuadGen/squadgen/network/transport/
+!/SQuadGen/squadgen/network/transport/*.py
+!/SQuadGen/squadgen/util/
+!/SQuadGen/squadgen/util/misc.py
+!/SQuadGen/squadgen/util/util.py
+
+# CMake configures all drivers. Include the native source and headers it needs.
+!/SQuadGen/QuadTools/
+!/SQuadGen/QuadTools/LICENSE
+!/SQuadGen/QuadTools/CMakeLists.txt
+!/SQuadGen/QuadTools/driver/
+!/SQuadGen/QuadTools/driver/*.cpp
+!/SQuadGen/QuadTools/src/
+!/SQuadGen/QuadTools/src/**/
+!/SQuadGen/QuadTools/src/**/*.c
+!/SQuadGen/QuadTools/src/**/*.cc
+!/SQuadGen/QuadTools/src/**/*.cpp
+!/SQuadGen/QuadTools/src/**/*.h
+!/SQuadGen/QuadTools/src/**/*.hh
+!/SQuadGen/QuadTools/src/**/*.hpp
+!/SQuadGen/QuadTools/src/**/*.ih
+!/SQuadGen/QuadTools/src/**/*.inc
+!/SQuadGen/QuadTools/src/**/*.inl
+
+# SeamPrep package. Setuptools reads code/readme.md during installation.
+!/seamprep/
+!/seamprep/code/
+!/seamprep/code/pyproject.toml
+!/seamprep/code/readme.md
+!/seamprep/code/seamprep/
+!/seamprep/code/seamprep/*.py
+
+# Setup scripts, dependency pins, and small URL/checksum manifests only.
+# GPU checks are called by the installers. Quad extraction imports validate_mesh.
+!/SQuadGen/rocm/
+!/SQuadGen/rocm/install.sh
+!/SQuadGen/rocm/build_quadtools.sh
+!/SQuadGen/rocm/check_gpu.py
+!/SQuadGen/rocm/validate_mesh.py
+!/SQuadGen/rocm/constraints.txt
+!/SQuadGen/rocm/requirements.txt
+!/SQuadGen/rocm/requirements-lock.txt
+!/SQuadGen/rocm/checkpoints.json
+!/SQuadGen/rocm/download_checkpoints.py
+!/seamprep/rocm/
+!/seamprep/rocm/install.sh
+!/seamprep/rocm/check_gpu.py
+!/seamprep/rocm/constraints.txt
+!/seamprep/rocm/requirements.txt
+
+# SeamPrep training meshes and run outputs.
+/seamprep/training/
+/seamprep/runs/
+
+# Exclude local files even inside an allowed source tree.
+.*
+__pycache__/
+build/
+dist/
+cache/
+venv/
+checkpoints/
+outputs/
+tests/
+test/
+validation/
+test_*.py
+*_test.py
+conftest.py
+!/.gitignore
+!/.gitattributes
+
+# Ship only the packaged SeamPrep model and its matching configuration.
+!/seamprep/unpack.py
+!/seamprep/checkpoints/
+!/seamprep/checkpoints/night/
+!/seamprep/checkpoints/night/config.json
+!/seamprep/checkpoints/archive/
+!/seamprep/checkpoints/archive/night.zip.[0-9][0-9][0-9]

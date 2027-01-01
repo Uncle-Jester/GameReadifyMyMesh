@@ -1,0 +1,5 @@
+numpy==1.26.4
+trimesh==4.12.2
+safetensors==0.7.0
+pytest==9.0.2
+pillow==13.0.0

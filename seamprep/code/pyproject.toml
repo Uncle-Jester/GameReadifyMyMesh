@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seamprep"
+version = "0.3.0"
+description = "UV seam prediction for Mesh Prep, with light fine-tuning"
+readme = "readme.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy",
+    "trimesh>=4.0",
+    "safetensors",
+    "pillow",  # trimesh drops UVs without it
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["seamprep"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

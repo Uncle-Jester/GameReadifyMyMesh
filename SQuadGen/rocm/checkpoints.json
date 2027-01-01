@@ -1,0 +1,12 @@
+[
+  {
+    "path": "checkpoints/ckpts/sqvae_geomae.safetensors",
+    "url": "https://huggingface.co/microsoft/SQuadGen/resolve/main/ckpts/sqvae_geomae.safetensors",
+    "sha256": "794cf4cd61796104c6ea49ca83874540a353b1485350cbdc4df84996cac2eddc"
+  },
+  {
+    "path": "checkpoints/ckpts/sqdiffuse.safetensors",
+    "url": "https://huggingface.co/microsoft/SQuadGen/resolve/main/ckpts/sqdiffuse.safetensors",
+    "sha256": "8627f59fd1feed724a0da11d4d04f23903d1d543569848b1b17267a8ce05b2e3"
+  }
+]

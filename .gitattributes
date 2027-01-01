@@ -1,0 +1,2 @@
+*.sh text eol=lf
+seamprep/checkpoints/archive/night.zip.* binary -delta

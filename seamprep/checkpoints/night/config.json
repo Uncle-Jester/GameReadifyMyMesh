@@ -1,0 +1,17 @@
+{
+  "num_heads": 16,
+  "head_dim": 64,
+  "mlp_mult": 4.0,
+  "multi_stream_layers": 4,
+  "fused_layers": 28,
+  "mapping_dim": 768,
+  "time_fourier_dim": 256,
+  "fourier_freqs": 8,
+  "num_latents": 1024,
+  "condition_dim": 1024,
+  "condition_heads": 8,
+  "condition_layers": 8,
+  "point_feats": 3,
+  "face_count_control": true,
+  "point_size": 40960
+}
