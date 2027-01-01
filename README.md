@@ -6,7 +6,7 @@ For a first run, all you need is **Blender 5.2** and **SimplyFive Light** (teste
 
 ## Install the add-on
 
-Install and enable SimplyFive Light in Blender. If you already have `MeshPrep.zip`, skip the build step.
+Install and enable SimplyFive Light in Blender. If you already have `MeshPrep.zip`, skip the build step. (At some point i will make the build a github action like with the rest of my repos, but this one is a little bit trickier so i cant be bothered to do it at this very moment)
 
 To build the add-on, open a terminal in the folder containing this README.
 
